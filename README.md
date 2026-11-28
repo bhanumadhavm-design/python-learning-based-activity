@@ -1,7 +1,7 @@
-NAME : M. Bhanu Madhav
-SECTION : 03
-ROLL NUMBER : 26000613
-COLLEGE : NRI university
+NAME : M. Bhanu Madhav.
+SECTION : 03.
+ROLL NUMBER : 26000613.
+COLLEGE : NRI university.
 
 **PROJECT DETAILS**
 
